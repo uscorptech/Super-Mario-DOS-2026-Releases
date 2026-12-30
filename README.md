@@ -2,7 +2,7 @@
 
 Gioco platform gratuito per browser e Windows, con 7 livelli e le relative varianti Turbo.
 
-**[Gioca online](https://www.uscorp.it/smd/?v=2.6.3)** · **[Scarica la versione 2.6.3](https://github.com/uscorptech/Super-Mario-DOS-2026-Releases/releases/latest)**
+**[Gioca online](https://www.uscorp.it/smd/?v=2.7.0)** · **[Scarica la versione 2.7.0](https://github.com/uscorptech/Super-Mario-DOS-2026-Releases/releases/latest)**
 
 ## Come giocare
 
@@ -14,6 +14,8 @@ Per Windows, scarica SuperMarioDOS2026-Windows.zip, estrailo e avvia SuperMarioD
 - Freccia Giù o S per entrare nei tubi.
 - Esc o P per la pausa. Frecce, Tab e Invio per usare i menu.
 - Supporto per gamepad. F11 nel browser Windows per lo schermo intero.
+
+Puoi giocare online come ospite oppure registrare lo username dal menu in alto a destra. Con un account ritrovi i livelli sbloccati, i record e i fantasmi delle prove a tempo anche su un altro dispositivo. Conserva la password perché non è previsto il recupero.
 
 La Top 10 Punteggio premia il totale più alto. La Top 10 Tempo dà la precedenza a chi è arrivato più lontano e, a parità di livello, a chi ha impiegato meno tempo. La stella indica una vittoria nel 7T. I record possono provenire da partite diverse. La versione offline conserva le due classifiche sul dispositivo. I download corrispondono alla versione distribuita su uscorp.it e sono accompagnati dalle impronte SHA-256.
 
