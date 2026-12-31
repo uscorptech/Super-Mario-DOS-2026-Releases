@@ -24,3 +24,8 @@ La Top 10 Punteggio premia il totale più alto. La Top 10 Tempo dà la precedenz
 Basato su Mario & Luigi (DOS, 1994) di Mike Wiering. Conversione, motore browser, livelli aggiuntivi ed editor di Uscorp Tech. Fan game non ufficiale senza scopo di lucro. Personaggi di proprietà Nintendo.
 
 [Sito Uscorp Tech](https://www.uscorp.it/) · [Supporto](https://www.uscorp.it/contatti/)
+
+
+## Windows 2.7.2
+
+Pacchetti distinti per x64 e ARM64. ARM64 richiede Windows 11 su ARM e .NET Framework 4.8.1. Il gioco e le musiche della versione pubblicata sono conservati. [Download](https://www.uscorp.it/games/super-mario-dos/downloads/).
