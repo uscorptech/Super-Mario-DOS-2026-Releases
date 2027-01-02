@@ -2,7 +2,7 @@
 
 Gioco platform gratuito per browser, Windows e Linux, con 7 livelli e le relative varianti Turbo.
 
-**[Gioca online](https://www.uscorp.it/smd/?v=2.7.3)** · **[Scarica la versione 2.7.3](https://github.com/uscorptech/Super-Mario-DOS-2026-Releases/releases/latest)**
+**[Gioca online](https://www.uscorp.it/smd/?v=2.7.4)** · **[Scarica la versione 2.7.4](https://github.com/uscorptech/Super-Mario-DOS-2026-Releases/releases/latest)**
 
 ## Come giocare
 
