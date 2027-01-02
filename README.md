@@ -1,12 +1,14 @@
 # Super Mario DOS 2026
 
-Gioco platform gratuito per browser e Windows, con 7 livelli e le relative varianti Turbo.
+Gioco platform gratuito per browser, Windows e Linux, con 7 livelli e le relative varianti Turbo.
 
-**[Gioca online](https://www.uscorp.it/smd/?v=2.7.1)** · **[Scarica la versione 2.7.1](https://github.com/uscorptech/Super-Mario-DOS-2026-Releases/releases/latest)**
+**[Gioca online](https://www.uscorp.it/smd/?v=2.7.3)** · **[Scarica la versione 2.7.3](https://github.com/uscorptech/Super-Mario-DOS-2026-Releases/releases/latest)**
 
 ## Come giocare
 
-Per Windows, scarica SuperMarioDOS2026-Windows.zip, estrailo e avvia SuperMarioDOS2026.exe. Il gioco si apre nel browser e funziona anche senza connessione. Puoi usare il file HTML portatile dalla stessa release.
+Per Windows scegli lo ZIP x64 o ARM64, estrailo e avvia SuperMarioDOS2026.exe. ARM64 richiede Windows 11 su ARM con .NET Framework 4.8.1. Puoi anche aprire il file HTML portatile nel browser. Su Linux è disponibile un [pacchetto DEB per x64 e ARM64](https://www.uscorp.it/games/super-mario-dos/downloads/).
+
+Quando perdi una vita, recuperi il punteggio dell’ultimo checkpoint raggiunto o quello di inizio livello. Conservi le monete. Il bonus di fine livello si aggiunge al totale con cui inizi il livello successivo.
 
 - Frecce o A/D per muoverti.
 - Spazio, W o Freccia Su per saltare. Tieni premuto per saltare più in alto.
@@ -24,8 +26,3 @@ La Top 10 Punteggio premia il totale più alto. La Top 10 Tempo dà la precedenz
 Basato su Mario & Luigi (DOS, 1994) di Mike Wiering. Conversione, motore browser, livelli aggiuntivi ed editor di Uscorp Tech. Fan game non ufficiale senza scopo di lucro. Personaggi di proprietà Nintendo.
 
 [Sito Uscorp Tech](https://www.uscorp.it/) · [Supporto](https://www.uscorp.it/contatti/)
-
-
-## Windows 2.7.2
-
-Pacchetti distinti per x64 e ARM64. ARM64 richiede Windows 11 su ARM e .NET Framework 4.8.1. Il gioco e le musiche della versione pubblicata sono conservati. [Download](https://www.uscorp.it/games/super-mario-dos/downloads/).
